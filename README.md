@@ -6,7 +6,7 @@ This project combines data cleaning, exploratory data analysis (EDA), feature en
 
 ---
 
-[📄 Executive Report](reports/Global_Coffee_Market_Analysis_Executive_Report.pdf)
+[📄 Executive Report](https://drive.google.com/file/d/1iAplfx4dO74wpKBh7gXjRb_sYpMU0IrP/view?usp=drive_link)
 
 [📓 Jupyter Notebook](notebooks/global-coffee-market-analysis.ipynb)
 
