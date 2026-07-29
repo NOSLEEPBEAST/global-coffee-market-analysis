@@ -10,7 +10,7 @@ This project combines data cleaning, exploratory data analysis (EDA), feature en
 
 [📓 Jupyter Notebook](notebooks/global-coffee-market-analysis.ipynb)
 
-[📊 Tableau Dashboard](tableau/Global_Coffee_Market_Analysis_1990_2019.twbx)
+[📊 Tableau Dashboard](https://public.tableau.com/app/profile/ezequiel.gonzalez6062/viz/Global_Coffe_Market_Analysis_1990-2019/Dashboard1?publish=yes)
 
 ## 📸 Dashboard Preview
 
