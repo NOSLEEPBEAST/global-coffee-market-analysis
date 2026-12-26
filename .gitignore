@@ -1,0 +1,5 @@
+# Tableau temporary and recovery files
+~*.twbr
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

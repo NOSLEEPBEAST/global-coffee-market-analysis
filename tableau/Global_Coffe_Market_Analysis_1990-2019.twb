@@ -28,7 +28,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='coffee_master' name='textscan.15qc31t06g8x4q1b06ct31p6qi31'>
-            <connection class='textscan' directory='C:/Users/wwwCo/Desktop/global-coffee-market-analysis/data/processed' filename='coffee_master.csv' password='' server='' />
+            <connection class='textscan' directory='../data/processed' filename='coffee_master.csv' password='' server='' />
           </named-connection>
         </named-connections>
         <relation connection='textscan.15qc31t06g8x4q1b06ct31p6qi31' name='coffee_master.csv' table='[coffee_master#csv]' type='table'>
@@ -171,7 +171,7 @@
         </groupfilter>
       </group>
       <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
-        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='C:/Users/wwwCo/AppData/Local/Temp/TableauTemp/#TableauTemp_1fbjjmx03z63is155bpcl0fqr3ks.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='06/15/2026 08:46:10 AM' username='tableau_internal_user'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='C:/Users/user/AppData/Local/Temp/TableauTemp/#TableauTemp_1fbjjmx03z63is155bpcl0fqr3ks.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='06/15/2026 08:46:10 AM' username='tableau_internal_user'>
           <relation name='Extract' table='[Extract].[Extract]' type='table' />
           <metadata-records>
             <metadata-record class='column'>
@@ -827,7 +827,7 @@
         <title>
           <formatted-text>
             <run bold='true' fontcolor='#1b1b1b' fontname='Benton Sans Book' fontsize='10'>🏆 </run>
-            <run bold='true' fontcolor='#1b1b1b' fontsize='10'>Largest Consumer</run>
+            <run bold='true' fontcolor='#1b1b1b' fontsize='10'>Top Consumer (producers)</run>
           </formatted-text>
         </title>
       </layout-options>
