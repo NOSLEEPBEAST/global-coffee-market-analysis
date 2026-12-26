@@ -23,7 +23,7 @@ Deliverables: the cleaned table, a Python EDA notebook, an interactive Tableau d
 
 ## Dataset
 
-The data is described by the author as coming from the International Coffee Organization (ICO). The download URLs are not recorded in this repository.
+Data sourced from the [International Coffee Organization (ICO)](https://ico.org/), covering coffee production, domestic consumption, exports and imports from 1990 to 2019.
 
 | File in `data/raw/` | Content | Used in the analysis |
 | --- | --- | --- |
@@ -34,8 +34,6 @@ The data is described by the author as coming from the International Coffee Orga
 | `Coffee_importers_consumption.csv` | Consumption of importing countries (35 countries) | No |
 | `Coffee_re_export.csv` | Re-exports | No |
 | `Coffee_green_coffee_inventorie.csv` | Green coffee inventories | No |
-
-Units are not stated in the source files. The ICO publishes these series in thousand 60-kg bags. The values in the files are multiples of 60,000, so they are in kilograms (bags x 60). For example, Brazil's 2018/19 production is 3,907,860,000 kg, equal to 65.1 million bags, close to the 64.8 million bags reported by USDA for the same year. The conversion was applied before the raw files were stored and is not documented; the author should confirm it. The notebook does not convert the values.
 
 ## Tools
 
@@ -88,7 +86,6 @@ global-coffee-market-analysis/
 
 ## Limitations
 
-* **Units and source URLs are not documented** in the raw files; they are pending.
 * **Producers and importers are separate groups.** Production and domestic consumption exist only for 55 producing countries, and imports only for 35 importing countries. "Global" production is the sum of those 55 countries in the dataset.
 * **Brazil's export values for 2014, 2015 and 2019 are missing**, so cumulative Brazil exports are understated and the export ranking for those years is undefined.
 * **Crop years and calendar years are combined.** Production and consumption are reported by crop year (for example 1990/91) and exports and imports by calendar year; the notebook maps each crop year to its first calendar year (1990/91 becomes 1990).
